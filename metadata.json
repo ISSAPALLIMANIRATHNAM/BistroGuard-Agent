@@ -1,0 +1,6 @@
+{
+  "name": "BistroGuard",
+  "description": "Production restaurant reservation agent for The Corner Bistro with deterministic guardrails, FAQ retrieval, human-in-the-loop escalations, and automated evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
